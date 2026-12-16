@@ -1,0 +1,10 @@
+{
+  "project": "SkillBridge",
+  "title": "Workforce Training Outcomes",
+  "sector": "Workforce Development",
+  "subject": "training cohort",
+  "metric": "Overdue assessments",
+  "unit": "assessments",
+  "threshold": 5,
+  "sample": "Cohort A"
+}
